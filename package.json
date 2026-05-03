@@ -1,17 +1,20 @@
 {
-  "name": "vakilconnect",
+  "name": "vakilconnect-local",
   "version": "1.0.0",
-  "private": true,
-  "description": "India's legal marketplace — zero-dependency Node.js server",
-  "main": "local-dev/server-nodeps.js",
+  "description": "VakilConnect local dev — SQLite-based, zero-config",
+  "main": "server.js",
   "scripts": {
-    "start": "node --experimental-sqlite local-dev/server-nodeps.js",
-    "dev": "node --experimental-sqlite local-dev/server-nodeps.js",
-    "test": "node local-dev/test-api.js"
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^11.3.0",
+    "socket.io": "^4.7.2",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5"
   },
   "engines": {
-    "node": ">=22.5.0"
-  },
-  "author": "Deepu <sukoonpad@gmail.com>",
-  "license": "UNLICENSED"
+    "node": ">=18.0.0"
+  }
 }
